@@ -1,0 +1,40 @@
+@media screen and (max-width:1000px) {
+    .links ul{
+     display: none;
+    }
+}
+@media screen and (min-width:1000px) {
+    .md-50{
+    width: 49%;
+    }
+    .md-40{
+        width: 40%;
+    }
+        .review{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-section{
+    flex-flow:row;
+}
+
+.review-left{
+     position:sticky;
+       top: 90px; 
+}
+
+}
+@media screen and (min-width:1300px) {
+   .Specification-table{
+        overflow-x: hidden;
+    }
+     .md-16{
+        width: 24%;
+    }
+
+}
+@media screen and (min-width: 950px){
+    .Winner{
+        width: 35%;
+    }
+}
